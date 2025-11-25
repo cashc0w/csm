@@ -1,0 +1,23 @@
+.white-fill-black-stroke {
+  -fx-fill: white;
+  -fx-stroke: black;
+}
+
+.white-fill{
+  -fx-fill: white;
+}
+
+.red-fill-blue-stroke {
+  -fx-fill: red;
+  -fx-stroke: blue;
+}
+
+.black-border {
+  -fx-stroke: black;
+  -fx-stroke-width: 5;
+}
+
+#red-stroke-green-fill {
+  -fx-stroke: red;
+  -fx-fill: green;
+}

@@ -1,0 +1,27 @@
+420-202-RE Shahriar Istiaque F252 
+Introduction to Java, Programming and Data Structure 
+Y. Daniel Liang
+SOEN145 Cooper Adam A121
+Core Java 
+Cay Horstmann
+COMP345 Aniston Adam E231
+Microsoft Visual C# Step by Step
+John Sharp
+SOEN123 Wise Maria A231
+The HTML PocketGuid
+Bruce Hyslop
+ENCS121 Aerenson Pedro E121
+Object Oriented Data Structure Using Java
+Nell Dale
+ENCS323 Dalico Daniel D121
+Android Programming Concepts
+Trisch Cornez
+COMP126 Hershman Ariel D238
+Buiding Applicatios with .NET
+Ted Pattison
+EC156 Jackson Gabriel A237
+Economics in One Lesson
+Henry Hazlitt
+AC253 Brown Hugo E238
+Financial Accounting
+David Scholtzer
